@@ -1,0 +1,48 @@
+/* Write your CSS here */
+.active-event-container {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.details-container {
+  text-align: center;
+}
+
+.details-image {
+  width: 250px;
+}
+
+.no-active-event-description {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 22px;
+}
+
+.description {
+  color: #475569;
+  font-family: 'Roboto';
+  margin-top: 20px;
+}
+
+.register-button {
+  background-color: #0967d2;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.registered-heading {
+  color: #323f4b;
+  font-family: 'Roboto';
+}
+
+.closed-heading {
+  color: #323f4b;
+  font-family: 'Roboto';
+}

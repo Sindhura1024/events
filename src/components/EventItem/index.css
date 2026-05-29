@@ -1,0 +1,27 @@
+.event-item {
+  width: 45%;
+  margin: 10px;
+}
+
+.event-button {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.event-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.event-name {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 20px;
+}
+
+.event-location {
+  color: #f8fafc;
+  font-family: 'Roboto';
+}

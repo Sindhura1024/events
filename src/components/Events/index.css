@@ -1,0 +1,22 @@
+.events-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.events-list-container {
+  width: 60%;
+  background-color: #323f4b;
+  padding: 20px;
+}
+
+.events-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+}
+
+.events-list {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
